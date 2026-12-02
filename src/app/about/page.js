@@ -4,10 +4,7 @@ export default function About() {
       {/* NAVBAR */}
       <nav className="navbar">
 
-        <div className="logo">
-          TJ.
-        </div>
-
+        
         <div className="nav-links">
 
           <a href="/">
@@ -22,10 +19,7 @@ export default function About() {
             Projects
           </a>
 
-          <a href="/contact">
-            Contact
-          </a>
-
+          
         </div>
 
       </nav>
@@ -79,7 +73,7 @@ export default function About() {
             </h2>
 
             <p>
-              <strong>Name:</strong> Thushar J
+              <strong>Name:</strong> Yogitha
             </p>
 
             <p>
@@ -87,7 +81,7 @@ export default function About() {
             </p>
 
             <p>
-              <strong>Interest:</strong> AI & Web Development
+              <strong>Interest:</strong> AI & Java Development
             </p>
 
             <p>
@@ -108,7 +102,7 @@ export default function About() {
       <footer>
 
         <p>
-          © 2026 Thushar J. All rights reserved.
+          © 2026 Yogitha. All rights reserved.
         </p>
 
       </footer>

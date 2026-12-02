@@ -5,16 +5,13 @@ export default function Home() {
     <>
       {/* NAVBAR */}
       <nav className="navbar">
-        <div className="logo">TJ.</div>
-
         <div className="nav-links">
           <a href="/">Home</a>
           <a href="/about">About</a>
           <a href="/projects">Projects</a>
-          <a href="/contact">Contact</a>
+         
         </div>
       </nav>
-
       {/* HERO SECTION */}
       <main className="hero">
 
@@ -23,7 +20,7 @@ export default function Home() {
           <p className="hello">HELLO, I'M</p>
 
           <h1>
-            Thushar <span>J</span>
+            Yogitha <span></span>
           </h1>
 
           <h2>
@@ -44,32 +41,20 @@ export default function Home() {
               View My Projects
             </a>
 
-            <a
-              href="/contact"
-              className="secondary-btn"
-            >
-              Contact Me
-            </a>
-
+           
           </div>
 
           <div className="social-links">
 
             <a
-              href="https://github.com/Thuhar999"
+              href="https://github.com/y72348239-maker"
               target="_blank"
               rel="noopener noreferrer"
             >
               GitHub
             </a>
 
-            <a
-              href="https://www.linkedin.com/in/thushar-j-kotian-aa76183ba"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              LinkedIn
-            </a>
+            
 
           </div>
 
@@ -83,8 +68,8 @@ export default function Home() {
           <div className="profile-rectangle">
 
             <Image
-              src="/profile.jpeg"
-              alt="Thushar J"
+              src="/yogitha.jpg"
+              alt="Yogitha"
               width={240}
               height={300}
               priority
@@ -93,7 +78,7 @@ export default function Home() {
           </div>
 
           <h3>
-            Thushar J
+            Yogitha
           </h3>
 
           <p>
@@ -121,14 +106,14 @@ export default function Home() {
 
           <div className="skill">C</div>
           <div className="skill">C++</div>
-          <div className="skill">Python</div>
-          <div className="skill">JavaScript</div>
-          <div className="skill">Next.js</div>
+          <div className="skill">Java</div>
+
+         
           <div className="skill">HTML</div>
           <div className="skill">CSS</div>
-          <div className="skill">OpenCV</div>
-          <div className="skill">YOLO</div>
-          <div className="skill">Node.js</div>
+        
+         
+          
           <div className="skill">GitHub</div>
 
         </div>
@@ -140,7 +125,7 @@ export default function Home() {
 
       <footer>
         <p>
-          © 2026 Thushar J. All rights reserved.
+          © 2026 Yogitha. All rights reserved.
         </p>
       </footer>
 
